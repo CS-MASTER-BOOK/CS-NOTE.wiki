@@ -1,4 +1,4 @@
-## ⚙️ 운영체제 질문과 답변! 
+## ✨CS‐NOTE 목차✨
 
 <details>
 <summary> ⚙️운영체제⚙️ </summary>
