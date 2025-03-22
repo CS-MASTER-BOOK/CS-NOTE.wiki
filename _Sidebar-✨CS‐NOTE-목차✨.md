@@ -1,7 +1,7 @@
 <h2 align='center'>✨CS‐NOTE 목차✨</h2>
 
 <details>
-<summary> ⚙️운영체제⚙️ </summary>
+<summary align = 'center'> ⚙️운영체제⚙️ </summary>
 <div markdown=1>
 
 - [[ [OS 01] 메모리 할당 중, 연속(Contiguous)방식과 불연속(Non contiguous) 방식에 대해 설명해주세요 | [OS 01] 메모리 할당 중, 연속(Contiguous)방식과 불연속(Non contiguous) 방식에 대해 설명해주세요]]
