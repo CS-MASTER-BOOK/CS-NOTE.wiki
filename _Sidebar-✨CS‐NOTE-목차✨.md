@@ -11,3 +11,10 @@
 - [[ [OS 03] 가상 메모리가 무엇인지 설명해주세요|[OS 03] 가상 메모리가 무엇인지 설명해주세요]]
 </div>
 </details>
+
+<details>
+	<summary align = 'center'> ⚙️운영체제⚙️ </summary>
+	<div markdown=1>
+	 - [[ [NETWORK-01]WEB-SOCKET 연결과정에 대해 설명해주세요! | [NETWORK-01]WEB-SOCKET 연결과정에 대해 설명해주세요! ]]
+    </div>
+</details>
