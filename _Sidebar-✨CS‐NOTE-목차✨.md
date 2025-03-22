@@ -1,4 +1,4 @@
-<h2 align='center'>✨CS‐NOTE 목차✨</div>
+<h2 align='center'>✨CS‐NOTE 목차✨</h2>
 
 <details>
 <summary> ⚙️운영체제⚙️ </summary>
